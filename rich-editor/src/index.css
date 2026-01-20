@@ -1,0 +1,9 @@
+html, body, #root {
+  direction: ltr !important;
+  unicode-bidi: plaintext !important;
+}
+
+[contenteditable] {
+  direction: ltr !important;
+  unicode-bidi: plaintext !important;
+}
